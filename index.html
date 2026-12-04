@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090817"><meta name="description" content="TANISHK AI — your colourful intelligent workspace.">
+<title>TANISHK AI • Beyond Ordinary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div><div class="grain"></div>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="/"><span class="brand-icon">✳</span><span class="brand-name">TANISHK<span>AI</span><small>INTELLIGENCE, REIMAGINED</small></span></a>
+  <button class="new-chat" id="newChat"><span>＋</span> New conversation <kbd>⌘ K</kbd></button>
+  <div class="section-label">YOUR SPACE</div>
+  <button class="nav-item active"><span class="nav-icon">✧</span> AI Assistant <i></i></button>
+  <button class="nav-item" id="clearHistory"><span class="nav-icon">◷</span> Clear conversation</button>
+  <div class="sidebar-art">
+    <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+    <div class="art-core">✦</div><span class="art-spark s1">✧</span><span class="art-spark s2">✦</span>
+    <b>Ideas have no limits.</b><small>Make your next big thing happen.</small>
+  </div>
+  <div class="sidebar-footer">
+    <div class="online"><span></span> SYSTEM ONLINE <b>●</b></div>
+    <div class="profile"><div class="profile-avatar">T</div><div><b>Tanishk AI</b><small>Personal workspace</small></div><span class="profile-menu">•••</span></div>
+  </div>
+</aside>
+<main class="main">
+<header class="topbar">
+  <div class="top-left"><button class="mobile-menu" id="menuToggle" aria-label="Open menu">☰</button><div class="crumb">Workspace <span>/</span> <b>AI Assistant</b></div></div>
+  <div class="top-right"><div class="model-pill"><i></i> TANISHK ENGINE <span>V1.0</span></div><button class="theme-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">☼</button></div>
+</header>
+<section class="chat-area" id="chatArea" aria-live="polite">
+  <div class="welcome" id="welcome">
+    <div class="hero-wrap"><div class="hero-ring ring1"></div><div class="hero-ring ring2"></div><div class="hero-icon">✳</div><span class="hero-star star1">✦</span><span class="hero-star star2">✧</span></div>
+    <div class="eyebrow"><span></span> A NEW WAY TO THINK <span></span></div>
+    <h1>Meet your ideas'<br><em>new superpower.</em></h1>
+    <p class="intro">Welcome to <b>TANISHK AI</b> — a space to explore ideas, solve problems and create extraordinary things.</p>
+    <div class="suggestion-heading"><span>✦</span> WHAT SHALL WE CREATE TODAY?</div>
+    <div class="suggestions">
+      <button class="suggestion s-purple" data-prompt="Give me 5 original and creative project ideas I can build."><span class="suggestion-icon">✧</span><span class="suggestion-copy"><b>Dream up ideas</b><small>Find a spark of inspiration</small></span><i>↗</i></button>
+      <button class="suggestion s-blue" data-prompt="Explain artificial intelligence in simple words with examples."><span class="suggestion-icon">◈</span><span class="suggestion-copy"><b>Explore a topic</b><small>Make complex things simple</small></span><i>↗</i></button>
+      <button class="suggestion s-pink" data-prompt="Help me write clean, well-structured code for a project."><span class="suggestion-icon">{ }</span><span class="suggestion-copy"><b>Build something</b><small>Turn code into creation</small></span><i>↗</i></button>
+      <button class="suggestion s-orange" data-prompt="Create a practical step-by-step roadmap for learning a new skill."><span class="suggestion-icon">◎</span><span class="suggestion-copy"><b>Plan your next move</b><small>Turn goals into action</small></span><i>↗</i></button>
+    </div>
+  </div>
+  <div class="messages" id="messages"></div>
+</section>
+<footer class="composer-wrap">
+  <form class="composer" id="chatForm">
+    <div class="composer-top"><span class="composer-spark">✦</span><textarea id="prompt" rows="1" maxlength="6000" placeholder="Ask anything. Imagine everything..." aria-label="Message TANISHK AI"></textarea></div>
+    <div class="composer-bottom"><div class="composer-tools"><button class="tool-btn" id="micBtn" type="button" title="Speak your message" aria-label="Speak your message">🎙️</button><button class="tool-btn" id="imageBtn" type="button" title="Create an image" aria-label="Create an image">🖼️</button><button class="tool-btn" id="voiceToggle" type="button" title="Toggle voice replies" aria-label="Toggle voice replies">🔊</button></div><span class="composer-note"><span class="note-dot"></span> AI is ready to create with you</span><span class="key-hint"><kbd>ENTER</kbd> to send</span><button class="send-btn" id="sendBtn" type="submit"><span>Send message</span><b>↑</b></button></div>
+  </form>
+  <p class="disclaimer">✦ Voice uses your browser speech support. Image generation requires the Cloudflare Workers AI binding.</p>
+</footer>
+</main></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="./app.js" defer></script>
+</body></html>
